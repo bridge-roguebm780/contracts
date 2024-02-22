@@ -16,5 +16,7 @@ interface IRegulatoryModule {
         address to_,
         uint256 amount_,
         address operator_
-    ) external view;
+    ) external view returns (bool);
+
+    function getTokenF() external view returns (address);
 }
